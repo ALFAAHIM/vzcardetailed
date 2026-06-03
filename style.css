@@ -1736,6 +1736,8 @@ a.ci-value:hover { color: var(--clr-green); }
 
   .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .gallery-item-lg { grid-column: span 2; }
+
+  .hero-canvas { object-position: 80% center; }
 }
 
 /* Mobile */
@@ -1802,6 +1804,8 @@ a.ci-value:hover { color: var(--clr-green); }
   /* Location */
   .location-cta-btns { flex-direction: column; }
   .location-cta-btns .btn { width: 100%; justify-content: center; }
+
+  .hero-canvas { object-position: 85% center; }
 }
 
 @media (max-width: 480px) {
@@ -1816,4 +1820,6 @@ a.ci-value:hover { color: var(--clr-green); }
   .hero-content {
     padding: 0 16px;
   }
+
+  .hero-canvas { object-position: 90% center; }
 }
